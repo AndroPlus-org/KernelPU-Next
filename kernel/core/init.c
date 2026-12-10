@@ -180,6 +180,25 @@ int __init kernelsu_init(void)
 		// can continue to access /data/app etc. after enforcement.
 		escape_to_root_for_init();
 
+		// ksu_cred was prepared from current->real_cred *before* the escape
+		// above, and prepare_creds() is a pointer copy.  On a runtime (LKM)
+		// late load the loading task can still carry the injector's planted
+		// fake cred, so ksu_cred->security aliases the SELinux blob living
+		// inside the reclaimed page that pins that cred.  Once the page is
+		// handed back to the buddy allocator, every override_creds(ksu_cred)
+		// site (sucompat execve/stat/faccessat, file_wrapper, su_mount_ns,
+		// throne_tracker, allowlist, kernel_umount) walks a dangling blob.
+		// Re-derive it from the cred just committed: slab-allocated, and no
+		// longer aliasing the planted one.
+		{
+			struct cred *fresh = prepare_creds();
+
+			if (fresh) {
+				put_cred(ksu_cred);
+				ksu_cred = fresh;
+			}
+		}
+
 		ksu_allowlist_init();
 		ksu_load_allow_list();
 
