@@ -1,0 +1,5 @@
+cargo:warning=sig: [80, 69, 0, 0]
+cargo:warning=magic: 0x20B
+cargo:warning=machine: 0x8664
+cargo:warning=valid_magic: true
+cargo:warning=valid_machine: true

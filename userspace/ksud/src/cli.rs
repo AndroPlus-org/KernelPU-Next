@@ -192,7 +192,7 @@ enum Debug {
     },
 
     /// Root Shell
-    Su {
+    Pu {
         /// switch to global mount namespace
         #[arg(short, long, default_value = "false")]
         global_mnt: bool,
@@ -580,9 +580,9 @@ pub fn run() -> Result<()> {
 
     ksucalls::setup_sigsys_handler();
 
-    // the kernel executes su with argv[0] = "su" and replace it with us
+    // the kernel executes pu with argv[0] = "pu" and replace it with us
     let arg0 = std::env::args().next().unwrap_or_default();
-    if arg0 == "su" || arg0.ends_with("/su") {
+    if arg0 == "pu" || arg0.ends_with("/pu") {
         return crate::su::root_shell();
     }
 
@@ -781,7 +781,7 @@ pub fn run() -> Result<()> {
                 println!("Kernel Version: {}", ksucalls::get_version());
                 Ok(())
             }
-            Debug::Su { global_mnt } => crate::su::grant_root(global_mnt),
+            Debug::Pu { global_mnt } => crate::su::grant_root(global_mnt),
             Debug::Test => assets::ensure_binaries(false),
             Debug::ExtractBinary { name, path } => {
                 let data = assets::get_asset_data(&name)?;

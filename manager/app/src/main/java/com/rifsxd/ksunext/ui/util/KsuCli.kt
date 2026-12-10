@@ -70,10 +70,10 @@ fun Uri.getFileName(context: Context): String? {
 fun createRootShellBuilder(globalMnt: Boolean = false): Shell.Builder {
     return Shell.Builder.create().run {
         val cmd = buildString {
-            append("${getKsuDaemonPath()} debug su")
+            append("${getKsuDaemonPath()} debug pu")
             if (globalMnt) append(" -g")
             append(" || ")
-            append("su")
+            append("pu")
             if (globalMnt) append(" --mount-master")
             append(" || ")
             append("sh")

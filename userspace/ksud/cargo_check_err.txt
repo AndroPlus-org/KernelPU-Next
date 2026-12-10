@@ -1,0 +1,23 @@
+   Compiling bindgen v0.72.1
+   Compiling ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud)
+error: failed to run custom build command for `ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud)`
+
+Caused by:
+  process didn't exit successfully: `C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\target\debug\build\ksud-e3fc828bc6a9eb2d\build-script-build` (exit code: 101)
+  --- stdout
+  cargo:rerun-if-changed=src/lkm_image_bootstrap.S
+  cargo:rerun-if-env-changed=KSU_LKM_BOOTSTRAP_OBJECT
+  cargo:rerun-if-env-changed=KSU_LKM_BOOTSTRAP_CC
+  cargo:rerun-if-env-changed=ANDROID_NDK_HOME
+  cargo:rerun-if-env-changed=ANDROID_NDK_ROOT
+  cargo:rerun-if-env-changed=TARGET
+  cargo:rerun-if-env-changed=BINDGEN_EXTRA_CLANG_ARGS_aarch64-linux-android
+  cargo:rerun-if-env-changed=BINDGEN_EXTRA_CLANG_ARGS_aarch64_linux_android
+  cargo:rerun-if-env-changed=BINDGEN_EXTRA_CLANG_ARGS
+  cargo:rerun-if-changed=src/ksu_uapi.h
+
+  --- stderr
+
+  thread 'main' (19544) panicked at C:\Users\hosig\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\bindgen-0.72.1\lib.rs:616:27:
+  Unable to find libclang: "the `libclang` shared library at C:\\Users\\hosig\\AppData\\Local\\Android\\Sdk\\ndk\\29.0.13113456\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\libclang.dll could not be opened: LoadLibraryExW failed"
+  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

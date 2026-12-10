@@ -1,0 +1,14 @@
+warning: patch `include-flate v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate)` was not used in the crate graph
+warning: patch `include-flate-codegen v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)` was not used in the crate graph
+warning: patch `include-flate-compress v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+   Compiling bindgentest v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.bindgentest)
+warning: bindgentest@0.1.0: sig: [80, 69, 0, 0]
+warning: bindgentest@0.1.0: magic: 0x20B
+warning: bindgentest@0.1.0: machine: 0x8664
+warning: bindgentest@0.1.0: valid_magic: true
+warning: bindgentest@0.1.0: valid_machine: true
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.69s

@@ -1,0 +1,21 @@
+    Updating git repository `https://github.com/rust-lang/libc`
+    Updating git repository `https://github.com/5ec1cff/android_bootimg`
+    Updating crates.io index
+    Updating git repository `https://github.com/KernelSU2/java-properties.git`
+    Updating git repository `https://github.com/KernelSU2/ksu_props`
+    Updating git repository `https://github.com/kstep/kernlog.rs`
+    Updating git repository `https://github.com/KernelSU2/rustix.git`
+warning: patch `include-flate-codegen v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)` was not used in the crate graph
+warning: patch `include-flate-compress v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+     Locking 243 packages to highest Rust 1.99.1 compatible versions
+      Adding base16ct v0.2.0 (available: v1.0.0)
+      Adding bindgen v0.72.1 (available: v0.73.2)
+      Adding generic-array v0.14.7 (available: v0.14.9)
+      Adding getrandom v0.4.3 (available: v0.4.4)
+      Adding jwalk v0.8.1 (available: v0.9.0)
+      Adding zip v8.6.0 (available: v9.9.0)
+      Adding zip-extensions v0.13.1 (available: v0.14.1)

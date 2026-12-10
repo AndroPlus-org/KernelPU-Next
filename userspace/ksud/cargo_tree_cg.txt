@@ -1,0 +1,42 @@
+include-flate-codegen v0.3.5 (proc-macro) (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)
+├── include-flate-compress v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)
+│   ├── libflate v2.3.2
+│   │   ├── adler32 v1.2.0
+│   │   ├── crc32fast v1.5.6
+│   │   │   └── cfg-if v1.0.5
+│   │   ├── dary_heap v0.3.9
+│   │   ├── libflate_lz77 v2.3.0
+│   │   │   ├── hashbrown v0.16.1
+│   │   │   │   ├── allocator-api2 v0.2.22
+│   │   │   │   ├── equivalent v1.0.3
+│   │   │   │   └── foldhash v0.2.0
+│   │   │   ├── no_std_io2 v0.9.4
+│   │   │   │   └── memchr v2.8.4
+│   │   │   └── rle-decode-fast v1.0.3
+│   │   └── no_std_io2 v0.9.4 (*)
+│   └── zstd v0.14.5
+│       └── zstd-safe v8.4.0
+│           └── zstd-sys v2.2.0+zstd.1.6.0
+│               [build-dependencies]
+│               ├── cc v1.13.0
+│               │   ├── find-msvc-tools v0.1.17
+│               │   ├── jobserver v0.1.35
+│               │   │   └── getrandom v0.4.3
+│               │   │       └── cfg-if v1.0.5
+│               │   └── shlex v2.0.1
+│               └── pkg-config v0.3.34
+├── proc-macro-error3 v3.1.1
+│   ├── proc-macro-error-attr3 v3.1.1 (proc-macro)
+│   │   ├── proc-macro2 v1.0.107
+│   │   │   └── unicode-ident v1.0.27
+│   │   └── quote v1.0.47
+│   │       └── proc-macro2 v1.0.107 (*)
+│   ├── proc-macro2 v1.0.107 (*)
+│   ├── quote v1.0.47 (*)
+│   └── syn v3.0.10
+│       ├── proc-macro2 v1.0.107 (*)
+│       ├── quote v1.0.47 (*)
+│       └── unicode-ident v1.0.27
+├── proc-macro2 v1.0.107 (*)
+├── quote v1.0.47 (*)
+└── syn v3.0.10 (*)

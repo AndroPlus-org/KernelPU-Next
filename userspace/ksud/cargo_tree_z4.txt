@@ -1,0 +1,124 @@
+warning: patch `include-flate-codegen v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)` was not used in the crate graph
+warning: patch `include-flate-compress v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+ Downloading crates ...
+  Downloaded anstyle v1.0.15
+  Downloaded clap_lex v1.1.2
+  Downloaded dary_heap v0.3.9
+  Downloaded android_system_properties v0.1.7
+  Downloaded anstyle-query v1.1.6
+  Downloaded const_format_proc_macros v0.2.37
+  Downloaded cpufeatures v0.3.2
+  Downloaded crossbeam v0.8.5
+  Downloaded colorchoice v1.0.6
+  Downloaded anstyle-wincon v3.0.12
+  Downloaded block-buffer v0.12.2
+  Downloaded clap_derive v4.6.9
+  Downloaded env_filter v2.1.0
+  Downloaded errno v0.3.15
+  Downloaded core_detect v1.0.0
+  Downloaded crossbeam-queue v0.3.14
+  Downloaded deranged v0.5.9
+  Downloaded async-trait v0.1.92
+  Downloaded anstream v1.0.1
+  Downloaded clap v4.6.10
+  Downloaded anstyle-parse v1.0.1
+  Downloaded crc-catalog v2.5.0
+  Downloaded env_logger v0.11.13
+  Downloaded anyhow v1.0.105
+  Downloaded clang-sys v1.9.1
+  Downloaded bytemuck v1.25.2
+  Downloaded crc32fast v1.5.6
+  Downloaded allocator-api2 v0.2.22
+  Downloaded cc v1.13.0
+  Downloaded find-msvc-tools v0.1.17
+  Downloaded const-oid v0.10.3
+  Downloaded const_format v0.2.37
+  Downloaded crossbeam-channel v0.5.17
+  Downloaded bumpalo v3.20.4
+  Downloaded bytes v1.12.2
+  Downloaded flate2 v1.1.11
+  Downloaded clap_builder v4.6.10
+  Downloaded chrono v0.4.45
+  Downloaded bstr v1.14.0
+  Downloaded encoding_rs v0.8.44
+  Downloaded hybrid-array v0.4.16
+  Downloaded include-flate-codegen v0.3.5
+  Downloaded include-flate-compress v0.3.5
+  Downloaded glob v0.3.4
+  Downloaded globset v0.4.22
+  Downloaded include-flate v0.3.5
+  Downloaded hashbrown v0.17.2
+  Downloaded ignore v0.4.35
+  Downloaded goblin v0.10.7
+  Downloaded is_executable v1.0.6
+  Downloaded itoa v1.0.19
+  Downloaded konst_macro_rules v0.2.19
+  Downloaded lazy_static v1.5.1
+  Downloaded konst v0.2.20
+  Downloaded libflate v2.3.2
+  Downloaded libbz2-rs-sys v0.2.7
+  Downloaded mime v0.3.18
+  Downloaded log v0.4.35
+  Downloaded memmap2 v0.9.12
+  Downloaded memchr v2.8.4
+  Downloaded lzma-rust2 v0.16.5
+  Downloaded multiversion_no_op v1.0.0
+  Downloaded num-conv v0.2.2
+  Downloaded pin-project-lite v0.2.19
+  Downloaded powerfmt v0.2.1
+  Downloaded proc-macro-error-attr3 v3.1.1
+  Downloaded proc-macro-error3 v3.1.1
+  Downloaded sha2 v0.11.3
+  Downloaded rustc-hash v2.1.4
+  Downloaded regex v1.13.2
+  Downloaded rust-embed-impl v8.14.0
+  Downloaded scopeguard v1.2.0
+  Downloaded regex-automata v0.4.19
+  Downloaded scroll_derive v0.13.2
+  Downloaded serde_derive v1.0.230
+  Downloaded regex-syntax v0.8.12
+  Downloaded rust-embed-utils v8.14.0
+  Downloaded serde_core v1.0.230
+  Downloaded rustversion v1.0.23
+  Downloaded serde_json v1.0.157
+  Downloaded serde v1.0.230
+  Downloaded rustix v1.1.6
+  Downloaded rust-embed v8.14.0
+  Downloaded simdutf8 v0.1.5
+  Downloaded syn v3.0.10
+  Downloaded time-core v0.1.9
+  Downloaded time v0.3.55
+  Downloaded tokio v1.54.1
+  Downloaded typed-path v0.12.4
+  Downloaded unicase v2.10.0
+  Downloaded unicode-normalization v0.1.26
+  Downloaded which v8.0.7
+  Downloaded windows-link v0.101.0
+  Downloaded walkdir v2.5.1
+  Downloaded unicode-width v0.2.3
+  Downloaded windows-sys v0.101.0
+  Downloaded zlib-rs v0.6.9
+  Downloaded zopfli v0.8.4
+  Downloaded zstd v0.14.5
+  Downloaded zstd-safe v8.4.0
+  Downloaded zstd-sys v2.2.0+zstd.1.6.0
+zstd-sys v2.2.0+zstd.1.6.0
+└── zstd-safe v8.4.0
+    └── zstd v0.14.5
+        └── include-flate-compress v0.3.5
+            └── include-flate-codegen v0.3.5 (proc-macro)
+                └── include-flate v0.3.5
+                    ├── rust-embed v8.14.0
+                    │   └── ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud)
+                    └── rust-embed-utils v8.14.0
+                        └── rust-embed v8.14.0 (*)
+
+zstd-sys v2.2.0+zstd.1.6.0
+└── zstd-safe v8.4.0
+    └── zstd v0.14.5
+        └── include-flate-compress v0.3.5
+            └── include-flate v0.3.5 (*)

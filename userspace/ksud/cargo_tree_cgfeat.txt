@@ -1,0 +1,127 @@
+include-flate-codegen v0.3.5 (proc-macro) (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)
+├── include-flate-compress v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)
+│   ├── libflate feature "default"
+│   │   ├── libflate v2.3.2
+│   │   │   ├── adler32 v1.2.0
+│   │   │   ├── crc32fast v1.5.6
+│   │   │   │   └── cfg-if feature "default"
+│   │   │   │       └── cfg-if v1.0.5
+│   │   │   ├── libflate_lz77 v2.3.0
+│   │   │   │   ├── hashbrown feature "default"
+│   │   │   │   │   ├── hashbrown v0.16.1
+│   │   │   │   │   │   ├── equivalent v1.0.3
+│   │   │   │   │   │   ├── foldhash v0.2.0
+│   │   │   │   │   │   └── allocator-api2 feature "alloc"
+│   │   │   │   │   │       └── allocator-api2 v0.2.22
+│   │   │   │   │   ├── hashbrown feature "allocator-api2"
+│   │   │   │   │   │   └── hashbrown v0.16.1 (*)
+│   │   │   │   │   ├── hashbrown feature "default-hasher"
+│   │   │   │   │   │   └── hashbrown v0.16.1 (*)
+│   │   │   │   │   ├── hashbrown feature "equivalent"
+│   │   │   │   │   │   └── hashbrown v0.16.1 (*)
+│   │   │   │   │   ├── hashbrown feature "inline-more"
+│   │   │   │   │   │   └── hashbrown v0.16.1 (*)
+│   │   │   │   │   └── hashbrown feature "raw-entry"
+│   │   │   │   │       └── hashbrown v0.16.1 (*)
+│   │   │   │   ├── no_std_io2 feature "alloc"
+│   │   │   │   │   └── no_std_io2 v0.9.4
+│   │   │   │   │       └── memchr v2.8.4
+│   │   │   │   └── rle-decode-fast feature "default"
+│   │   │   │       └── rle-decode-fast v1.0.3
+│   │   │   ├── dary_heap feature "default"
+│   │   │   │   └── dary_heap v0.3.9
+│   │   │   └── no_std_io2 feature "alloc" (*)
+│   │   └── libflate feature "std"
+│   │       ├── libflate v2.3.2 (*)
+│   │       ├── libflate_lz77 feature "std"
+│   │       │   ├── libflate_lz77 v2.3.0 (*)
+│   │       │   └── no_std_io2 feature "std"
+│   │       │       ├── no_std_io2 v0.9.4 (*)
+│   │       │       └── no_std_io2 feature "alloc" (*)
+│   │       └── no_std_io2 feature "std" (*)
+│   └── zstd feature "default"
+│       ├── zstd v0.14.5
+│       │   └── zstd-safe feature "std"
+│       │       ├── zstd-safe v8.4.0
+│       │       │   └── zstd-sys v2.2.0+zstd.1.6.0
+│       │       │       [build-dependencies]
+│       │       │       ├── cc feature "default"
+│       │       │       │   └── cc v1.13.0
+│       │       │       │       ├── jobserver v0.1.35
+│       │       │       │       │   ├── getrandom feature "default"
+│       │       │       │       │   │   └── getrandom v0.4.3
+│       │       │       │       │   │       └── cfg-if feature "default" (*)
+│       │       │       │       │   └── getrandom feature "std"
+│       │       │       │       │       └── getrandom v0.4.3 (*)
+│       │       │       │       ├── find-msvc-tools feature "default"
+│       │       │       │       │   └── find-msvc-tools v0.1.17
+│       │       │       │       └── shlex feature "default"
+│       │       │       │           ├── shlex v2.0.1
+│       │       │       │           └── shlex feature "std"
+│       │       │       │               └── shlex v2.0.1
+│       │       │       ├── cc feature "parallel"
+│       │       │       │   └── cc v1.13.0 (*)
+│       │       │       └── pkg-config feature "default"
+│       │       │           └── pkg-config v0.3.34
+│       │       ├── zstd-safe feature "alloc"
+│       │       │   └── zstd-safe v8.4.0 (*)
+│       │       └── zstd-sys feature "std"
+│       │           └── zstd-sys v2.2.0+zstd.1.6.0 (*)
+│       ├── zstd feature "arrays"
+│       │   ├── zstd v0.14.5 (*)
+│       │   └── zstd-safe feature "arrays"
+│       │       └── zstd-safe v8.4.0 (*)
+│       ├── zstd feature "legacy"
+│       │   ├── zstd v0.14.5 (*)
+│       │   └── zstd-safe feature "legacy"
+│       │       ├── zstd-safe v8.4.0 (*)
+│       │       └── zstd-sys feature "legacy"
+│       │           └── zstd-sys v2.2.0+zstd.1.6.0 (*)
+│       └── zstd feature "zdict_builder"
+│           ├── zstd v0.14.5 (*)
+│           └── zstd-safe feature "zdict_builder"
+│               ├── zstd-safe v8.4.0 (*)
+│               └── zstd-sys feature "zdict_builder"
+│                   └── zstd-sys v2.2.0+zstd.1.6.0 (*)
+├── proc-macro2 feature "default"
+│   ├── proc-macro2 v1.0.107
+│   │   └── unicode-ident feature "default"
+│   │       └── unicode-ident v1.0.27
+│   └── proc-macro2 feature "proc-macro"
+│       └── proc-macro2 v1.0.107 (*)
+├── quote feature "default"
+│   ├── quote v1.0.47
+│   │   └── proc-macro2 v1.0.107 (*)
+│   └── quote feature "proc-macro"
+│       ├── quote v1.0.47 (*)
+│       └── proc-macro2 feature "proc-macro" (*)
+├── syn feature "default"
+│   ├── syn v3.0.10
+│   │   ├── proc-macro2 v1.0.107 (*)
+│   │   ├── quote v1.0.47 (*)
+│   │   └── unicode-ident feature "default" (*)
+│   ├── syn feature "clone-impls"
+│   │   └── syn v3.0.10 (*)
+│   ├── syn feature "derive"
+│   │   └── syn v3.0.10 (*)
+│   ├── syn feature "parsing"
+│   │   └── syn v3.0.10 (*)
+│   ├── syn feature "printing"
+│   │   └── syn v3.0.10 (*)
+│   └── syn feature "proc-macro"
+│       ├── syn v3.0.10 (*)
+│       ├── proc-macro2 feature "proc-macro" (*)
+│       └── quote feature "proc-macro" (*)
+├── syn feature "full"
+│   └── syn v3.0.10 (*)
+└── proc-macro-error3 feature "default"
+    ├── proc-macro-error3 v3.1.1
+    │   ├── syn v3.0.10 (*)
+    │   ├── proc-macro2 feature "default" (*)
+    │   ├── quote feature "default" (*)
+    │   └── proc-macro-error-attr3 feature "default"
+    │       └── proc-macro-error-attr3 v3.1.1 (proc-macro)
+    │           ├── proc-macro2 feature "default" (*)
+    │           └── quote feature "default" (*)
+    └── proc-macro-error3 feature "syn3-error"
+        └── proc-macro-error3 v3.1.1 (*)

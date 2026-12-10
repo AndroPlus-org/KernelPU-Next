@@ -1,0 +1,8 @@
+﻿[package]
+name = "bindgentest"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clang-sys = { version = "=1.9.1", features = ["runtime"] }
+windows-sys = { version = "0.60", features = ["Win32_System_LibraryLoader", "Win32_Foundation", "Win32_System_Diagnostics_ToolHelp"] }

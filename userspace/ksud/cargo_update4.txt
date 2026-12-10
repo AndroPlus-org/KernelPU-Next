@@ -1,0 +1,8 @@
+error: failed to parse lock file at: C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\Cargo.lock
+
+Caused by:
+  TOML parse error at line 866, column 1
+      |
+  866 | [[package]]
+      | ^^^^^^^^^^^
+  missing field `name`

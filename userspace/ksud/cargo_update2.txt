@@ -1,0 +1,5 @@
+    Updating crates.io index
+     Locking 1 package to highest Rust 1.99.1 compatible version
+      Adding include-flate-compress v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)
+    Removing include-flate-compress v0.3.4
+note: pass `--verbose` to see 125 unchanged dependencies behind latest

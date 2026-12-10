@@ -1,0 +1,58 @@
+zstd v0.13.3
+├── zstd feature "arrays"
+│   └── zstd feature "default"
+│       └── include-flate-compress v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)
+│           └── include-flate-codegen v0.3.4 (proc-macro) (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)
+│               └── include-flate v0.3.4
+│                   ├── include-flate feature "default"
+│                   │   ├── rust-embed v8.12.0
+│                   │   │   ├── rust-embed feature "compression"
+│                   │   │   │   └── ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud)
+│                   │   │   │       └── ksud feature "default" (command-line)
+│                   │   │   ├── rust-embed feature "debug-embed"
+│                   │   │   │   └── ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud) (*)
+│                   │   │   ├── rust-embed feature "default"
+│                   │   │   │   └── ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud) (*)
+│                   │   │   └── rust-embed feature "include-flate"
+│                   │   │       └── rust-embed feature "compression" (*)
+│                   │   └── rust-embed-utils v8.12.0
+│                   │       ├── rust-embed-utils feature "compression"
+│                   │       │   └── rust-embed feature "compression" (*)
+│                   │       ├── rust-embed-utils feature "debug-embed"
+│                   │       │   └── rust-embed feature "debug-embed" (*)
+│                   │       ├── rust-embed-utils feature "default"
+│                   │       │   └── rust-embed v8.12.0 (*)
+│                   │       └── rust-embed-utils feature "include-flate"
+│                   │           └── rust-embed-utils feature "compression" (*)
+│                   ├── include-flate feature "deflate"
+│                   │   └── include-flate feature "default" (*)
+│                   └── include-flate feature "zstd"
+│                       └── include-flate feature "default" (*)
+│               ├── include-flate-codegen feature "deflate"
+│               │   └── include-flate feature "deflate" (*)
+│               └── include-flate-codegen feature "zstd"
+│                   └── include-flate feature "zstd" (*)
+│           ├── include-flate-compress feature "deflate"
+│           │   └── include-flate-codegen feature "deflate" (*)
+│           └── include-flate-compress feature "zstd"
+│               └── include-flate-codegen feature "zstd" (*)
+├── zstd feature "default" (*)
+├── zstd feature "legacy"
+│   └── zstd feature "default" (*)
+└── zstd feature "zdict_builder"
+    └── zstd feature "default" (*)
+
+zstd v0.13.3
+├── zstd feature "arrays"
+│   └── zstd feature "default"
+│       └── include-flate-compress v0.3.4 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)
+│           └── include-flate v0.3.4 (*)
+│           ├── include-flate-compress feature "deflate"
+│           │   └── include-flate feature "deflate" (*)
+│           └── include-flate-compress feature "zstd"
+│               └── include-flate feature "zstd" (*)
+├── zstd feature "default" (*)
+├── zstd feature "legacy"
+│   └── zstd feature "default" (*)
+└── zstd feature "zdict_builder"
+    └── zstd feature "default" (*)

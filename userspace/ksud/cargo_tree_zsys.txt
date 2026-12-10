@@ -1,0 +1,16 @@
+zstd-sys v2.0.16+zstd.1.5.7
+└── zstd-safe v7.2.4
+    └── zstd v0.13.3
+        └── include-flate-compress v0.3.4
+            └── include-flate-codegen v0.3.4 (proc-macro) (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)
+                └── include-flate v0.3.4
+                    ├── rust-embed v8.12.0
+                    │   └── ksud v0.1.0 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud)
+                    └── rust-embed-utils v8.12.0
+                        └── rust-embed v8.12.0 (*)
+
+zstd-sys v2.0.16+zstd.1.5.7
+└── zstd-safe v7.2.4
+    └── zstd v0.13.3
+        └── include-flate-compress v0.3.4
+            └── include-flate v0.3.4 (*)

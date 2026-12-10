@@ -1,0 +1,19 @@
+warning: patch `include-flate v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate)` was not used in the crate graph
+warning: patch `include-flate-codegen v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-codegen)` was not used in the crate graph
+warning: patch `include-flate-compress v0.3.5 (C:\Users\hosig\Documents\git\KernelPU-Next\userspace\ksud\.patch\include-flate-compress)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.02s
+     Running `target\debug\bindgentest.exe`
+is_loaded: false
+load result: false
+  [00] bindgentest.exe
+  [01] ntdll.dll
+  [02] KERNEL32.DLL
+  [03] KERNELBASE.dll
+  [04] bcryptprimitives.dll
+  [05] ucrtbase.dll
+  [06] VCRUNTIME140.dll
+  total: 7
